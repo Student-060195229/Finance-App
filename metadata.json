@@ -1,0 +1,6 @@
+{
+  "name": "FinanceOS Pro",
+  "description": "All-in-One Financial Calculator, Business Intelligence & Wealth Planning Platform featuring analytical metrics and AI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
